@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "certifi>=2026.11.20",
     "dbt>=2.0",
     "duckdb>=1.4.5",
 ]
