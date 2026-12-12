@@ -7,7 +7,7 @@
 | **dbt pipeline** | sources → cleaned model → insight marts | [`analytics/models/`](https://mitp7.github.io/dbt-duckdb-pipeline/#/resource/model/) |
 | **Data tests** | `unique` / `not_null` on every mart grain | [`schema.yml`](https://github.com/mitp7/dbt-duckdb-pipeline/blob/master/analytics/models/schema.yml) |
 | **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://mitp7.github.io/dbt-duckdb-pipeline/#/) |
-| **Public CI** | build + test + publish on every push | [Actions workflow](https://github.com/mitp7/dbt-duckdb-pipeline/blob/master/.github/workflows/dbt_build.yml) |
+| **Public CI** | build + test + publish on every push | [Actions workflow](https://github.com/mitp7/dbt-duckdb-pipeline/actions) |
 | **Environments** | local `dev` vs CI `prod` targets | [`ci/profiles.yml`](https://github.com/mitp7/dbt-duckdb-pipeline/blob/master/ci/profiles.yml) |
 | **Published warehouse** | one `ATTACH`, queryable by anyone | [Query it](https://github.com/mitp7/dbt-duckdb-pipeline/releases/tag/warehouse) |
 
